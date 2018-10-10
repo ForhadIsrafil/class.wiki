@@ -1,19 +1,19 @@
-# keyword arguments by parameters
+ keyword arguments by parameters
 def positional_argu(name, roll): 
 	print(name, roll, sep=' | ')
 positional_argu(name='forhad', roll=5088) # arguments
 
-# positional arguments without parameters
+ positional arguments without parameters
 def positional_argu(name, roll): 
 	print(name, roll, sep=' | ')
 positional_argu('forhad', 5088)
 
-# arbitrary number of arguments with positional arguments
+ arbitrary number of arguments with positional arguments
 def positional_argu(name, *other_name): # *other_name get & shows result in tuple format
 	print(name, other_name, sep=' | ')
 positional_argu('forhad', 'israfil', 'tuhin', 'raset')
 
-# arbitrary number of arguments with keyword arguments
+ arbitrary number of arguments with keyword arguments
 def positional_argu(name, **other_name):             # **other_name get & shows result in dictionary format
 	print(name, other_name)
 positional_argu(name='forhad', second_name='israfil', third_name='tuhin', others_name='raset') # pass argu with key must
